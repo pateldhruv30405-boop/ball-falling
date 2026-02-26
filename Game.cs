@@ -18,6 +18,7 @@ namespace MohawkGame2D
             Window.SetTitle("ball falling");
             Window.SetSize(400, 800);
             Window.ClearBackground(Color.White);
+
         }
 
         /// <summary>
